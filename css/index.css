@@ -1,0 +1,695 @@
+@charset "utf-8";
+
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+@font-face {
+    font-family: 'lilitaone';
+    src: url(/font/LilitaOne-Regular.ttf);
+}
+
+body {
+    overflow-x: hidden;
+}
+
+ul {
+    list-style: none;
+}
+
+a {
+    text-decoration: none;
+}
+
+header {
+    position: fixed;
+    z-index: 10;
+}
+
+.header1 {
+    padding: 10px 10px 10px 150px;
+    width: 1835px;
+    display: flex;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.6);
+}
+
+.header1 p {
+    font-size: 15px;
+    color: white;
+}
+
+.header2 {
+    display: flex;
+    padding: 10px 0;
+    padding-left: 150px;
+    width: 100%;
+    height: 80px;
+    justify-content: space-between;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.6);
+    /* align-items: center; */
+}
+
+.header2 .logo {
+    background: url(../img/logo.png);
+    background-repeat: no-repeat;
+    width: 145px;
+    height: 66px;
+}
+
+.header2 nav>ul {
+    display: flex;
+    width: 1200px;
+}
+
+.header2 nav>ul>li {
+    width: 30%;
+    text-align: center;
+    position: relative;
+    font-size: 21px;
+    line-height: 66px;
+}
+
+.header2 nav>ul>li>a {
+    color: white;
+    font-weight: 600;
+}
+
+.header2 nav>ul>li>ul {
+    position: absolute;
+    width: 80%;
+    left: 10%;
+    text-align: center;
+    top: 100px;
+    visibility: hidden;
+    opacity: 0;
+    transition: all 0.5s;
+    background-color: #fff;
+    border-radius: 20px;
+}
+
+.header2 nav>ul>li:hover ul {
+    visibility: visible;
+    opacity: 1;
+    top: 80px;
+}
+
+.header2 nav>ul>li>ul>li {
+    line-height: 50px;
+}
+
+.header2 nav>ul li>ul>li>a {
+    line-height: 2.2;
+    font-size: 17px;
+    color: #7B7B7B;
+    font-weight: 600;
+}
+
+.header2 nav>ul li>ul>li>a:hover {
+    color: #465FB2;
+}
+
+.header2-bcc {
+    height: 400px;
+    transition: height 0.5s;
+    background-color: #fff;
+    z-index: 0;
+}
+
+.header2-bcc nav>ul>li>a {
+    color: #465FB2;
+    font-weight: 600;
+}
+
+.main-video {
+    height: 1060px;
+}
+
+.sideheader {
+    position: relative;
+    right: 0;
+    top: 0;
+    width: 70px;
+    height: 100vh;
+    position: fixed;
+    color: white;
+    background-color: rgba(70, 95, 178, 0.8);
+    padding-top: 70px;
+    text-align: center;
+}
+
+.sideheader nav>p {
+    padding: 180px 0;
+    cursor: pointer;
+}
+
+.sideheader-menu li {
+    padding: 20px 0;
+}
+
+.sideheader-menu li:hover {
+    background-color: rgb(65, 65, 214);
+}
+
+.event {
+    position: fixed;
+    top: 0;
+    right: -400px;
+    width: 400px;
+    height: 100vh;
+    background-color: #fff;
+    padding: 60px 20px;
+    transition: right 0.3s;
+    z-index: 999;
+}
+
+.event.active {
+    right: 0;
+}
+
+.event-img1 {
+    text-align: center;
+}
+
+.event-img1 img{
+    padding-bottom: 5px;
+    margin: 0 auto;
+    width: 200px;
+    height: 200px;
+}
+
+.event-title {
+    display: flex;
+    justify-content: space-between;
+    width: 35%;
+    margin: 0 auto;
+    align-items: center;
+}
+.event h1 {
+    text-align: center;
+    font-size: 0.8rem;
+    padding-bottom: 10px;
+    color: #514E4E;
+}
+
+.event-title p {
+    font-size: 1rem;
+    width: 75px;
+    height: 30px;
+    font-weight: 600;
+    background-color: #E27648;
+    text-align: center;
+    border-radius: 20px;
+    color: white;
+}
+
+.event h2 {
+    text-align: center;
+    font-size: 1.4rem;
+    padding-bottom: 20px;
+}
+
+.event .btn {
+    position: absolute;
+    top: 1%;
+    right: 3%;
+    font-size: 2rem;
+    cursor: pointer;
+}
+
+.event .btn>span {
+    width: 20px;
+    height: 2px;
+    background-color: black;
+    top: 3%;
+    right: 3%;
+}
+
+
+.banner {
+    background: url(../img/banner.png)no-repeat center/cover;
+    width: 908px;
+    height: 568px;
+    position: absolute;
+    top: 30%;
+    left: 28%;
+}
+
+.section2bg {
+    background-image: linear-gradient(rgba(0, 0, 0, 0.8)), url(../img/161093176359235889.jpg);
+    width: 1920px;
+    height: 1080px;
+}
+
+.section2 .container {
+    max-width: 1784px;
+    padding: 180px 160px;
+}
+
+
+.l-title {
+    font-family: 'lilitaone';
+    font-size: 6rem;
+    color: white;
+    padding-bottom: 20px;
+}
+
+
+.l-text {
+    color: white;
+    padding: 20px 0;
+    font-size: 1.5rem;
+}
+
+.section2 .box-container ul {
+    display: flex;
+    justify-content: space-between;
+    padding-top: 80px;
+}
+
+.section2 .box-container .section2-box {
+    width: 310px;
+    height: 430px;
+    background-color: rgba(70, 95, 178, 0.8);
+    border-radius: 0 100px 0 0;
+    font-size: 1.2rem;
+    color: white;
+    text-align: center;
+    position: relative;
+}
+
+.section2 .box-container .section2-box h2 {
+    padding-top: 120px;
+}
+
+.section2 .box-container .section2-box1 {
+    background-image: url(../img/매거티.png);
+    background-repeat: no-repeat;
+    background-position: 50% 70%;
+}
+
+.section2 .box-container .section2-box1::before {
+    content: '';
+    background-image: url(../img/생태설명회\ 1.png);
+    position: absolute;
+    background-repeat: no-repeat;
+    width: 310px;
+    height: 430px;
+    top: 0;
+    left: 0;
+    opacity: 0.2;
+    transition: opacity 1.2s;
+}
+
+.section2 .box-container .section2-box2 {
+    background-image: url(../img/채소.png);
+    background-repeat: no-repeat;
+    background-position: 50% 70%;
+}
+
+.section2 .box-container .section2-box2::before {
+    content: '';
+    background-image: url(../img/체험\ 2.png);
+    position: absolute;
+    background-repeat: no-repeat;
+    width: 310px;
+    height: 430px;
+    top: 0;
+    left: 0;
+    opacity: 0.2;
+    transition: opacity 1.2s;
+}
+
+.section2 .box-container .section2-box3 {
+    background-image: url(../img/미로.png);
+    background-repeat: no-repeat;
+    background-position: 50% 70%;
+}
+
+.section2 .box-container .section2-box3::before {
+    content: '';
+    background-image: url(../img/아쿠아리움체험.png);
+    position: absolute;
+    background-repeat: no-repeat;
+    width: 310px;
+    height: 430px;
+    top: 0;
+    left: 0;
+    opacity: 0.2;
+    transition: opacity 1.2s;
+}
+
+.section2 .box-container .section2-box4 {
+    background-image: url(../img/물방울.png);
+    background-repeat: no-repeat;
+    background-position: 50% 70%;
+}
+
+.section2 .box-container .section2-box4::before {
+    content: '';
+    background-image: url(../img/이벤트와\ 공연\ 1.png);
+    position: absolute;
+    background-repeat: no-repeat;
+    width: 310px;
+    height: 430px;
+    top: 0;
+    left: 0;
+    opacity: 0.2;
+    transition: opacity 1.2s;
+}
+
+.section2 .box-container .section2-box:hover.section2-box::before {
+    opacity: 1;
+    cursor: pointer;
+}
+
+.section3bg {
+    background-image: linear-gradient(rgba(0, 0, 0, 0.7)), url(../img/천장수조\ 1.png);
+    width: 1920px;
+    height: 1107px;
+}
+
+.container {
+    max-width: 1784px;
+    padding: 180px 160px;
+}
+
+.section3 .r-title {
+    font-family: 'lilitaone';
+    font-size: 6rem;
+    color: white;
+    padding-bottom: 20px;
+    text-align: right;
+}
+
+.section3 .r-text {
+    color: white;
+    padding: 20px 0;
+    font-size: 1.5rem;
+    text-align: right;
+}
+
+.section3 ul {
+    display: flex;
+    justify-content: space-between;
+    padding-top: 80px;
+}
+
+.section3 ul>li {
+    width: 427px;
+    height: 530px;
+    border-radius: 50px 50px 50px 50px;
+    padding: 40px;
+    text-align: center;
+    cursor: pointer;
+    transition: transform 0.3s ease;
+}
+
+.section3 ul>li:hover {
+    transform: translateY(-70px);
+}
+
+.section3 ul>li img {
+    padding: 30px;
+}
+
+.section3 ul>li:nth-child(1) {
+    background-color: rgba(94, 213, 240, 0.9);
+    padding-top: 58px;
+}
+
+.section3 ul>li:nth-child(2) {
+    background-color: rgba(107, 174, 237, 0.9);
+    padding-top: 58px;
+}
+
+.section3 ul>li:nth-child(3) {
+    background-color: rgba(25, 141, 249, 0.9);
+}
+
+.section3 ul>li h1 {
+    font-size: 2.2rem;
+    color: white;
+    text-align: center;
+}
+
+.section3 ul>li p {
+    color: white;
+    font-size: 1.3rem;
+    text-align: center;
+    padding: 10px;
+    padding-bottom: 30px;
+}
+
+.section3 ul>li button {
+    width: 150px;
+    height: 50px;
+    background: rgba(0, 0, 0, 0);
+    border: 1px solid white;
+    color: white;
+    border-radius: 50px;
+    cursor: pointer;
+    font-size: 1.1rem;
+    font-weight: 600;
+}
+
+.section3 ul>li button:hover {
+    color: #465FB2;
+    background-color: aliceblue;
+}
+
+.section4bg {
+    background-image: linear-gradient(rgba(0, 0, 0, 0.8)), url(../img/토코투칸\ 1.png);
+    width: 1920px;
+    height: 1107px;
+}
+
+.section4-box {
+    display: flex;
+    justify-content: flex-end;
+    padding-top: 80px;
+}
+
+.section4-box>li:nth-child(1) {
+    width: 730px;
+    height: 502px;
+    padding: 80px 100px;
+    background-color: white;
+}
+
+.section4-box>li:nth-child(2) {
+    width: 730px;
+    height: 502px;
+    padding: 80px 100px;
+    background-color: #465FB2;
+}
+
+.section4-box-title-l {
+    display: flex;
+    gap: 50px;
+    align-items: center;
+    color: #465FB2;
+    padding-bottom: 10px;
+}
+
+.section4-ul-l {
+    padding-left: 35px;
+    padding-bottom: 54px;
+}
+
+.section4-box .section4-ul-l>li {
+    color: #465FB2;
+    list-style: disc;
+    font-size: 1.5rem;
+    font-weight: 700;
+    line-height: 2.2;
+}
+
+.section4-box .section4-ul-l>li::marker {
+    font-size: 2rem;
+    /* 점 크기 조절 */
+    color: #465FB2;
+    /* 점 색상 변경 */
+}
+
+.section4-ul-l-button {
+    width: 150px;
+    height: 40px;
+    background-color: rgba(255, 255, 255, 0);
+    border: 1px solid #465FB2;
+    border-radius: 30px;
+    color: #465FB2;
+    font-size: 1.1rem;
+    display: block;
+    margin: 0 auto;
+    cursor: pointer;
+    font-weight: 600;
+}
+
+.section4-ul-l-button:hover {
+    background-color: #465FB2;
+    color: white;
+}
+
+.section4-box-title-r {
+    display: flex;
+    gap: 50px;
+    align-items: center;
+    color: white;
+    padding-bottom: 10px;
+}
+
+.section4-box .section4-ul-r>li {
+    color: white;
+    display: flex;
+    justify-content: space-between;
+    font-weight: 700;
+    line-height: 2;
+    font-size: 1.5rem;
+    position: relative;
+    padding-left: 30px;
+}
+
+
+.section4-ul-r>li::before {
+    content: "•";
+    position: absolute;
+    left: 0;
+    top: 0;
+    color: white;
+    font-size: 2rem;
+    line-height: 1.5;
+}
+
+.section4-r-button {
+    display: flex;
+    justify-content: space-between;
+    padding-top: 20px;
+    cursor: pointer;
+}
+
+.section4-r-button1 {
+    width: 150px;
+    height: 40px;
+    background-color: rgba(255, 255, 255, 0);
+    border: 1px solid white;
+    border-radius: 30px;
+    color: white;
+    font-size: 1.1rem;
+    cursor: pointer;
+    font-weight: 600;
+}
+
+.section4-r-button1:hover {
+    background-color: white;
+    color: #465FB2;
+}
+
+.section4-r-button2 {
+    width: 150px;
+    height: 40px;
+    background-color: #E27648;
+    border: none;
+    border-radius: 30px;
+    color: white;
+    font-size: 1.1rem;
+    cursor: pointer;
+}
+
+.section5bg {
+    background-image: linear-gradient(rgba(0, 0, 0, 0.8)), url(../img/image\ 2.png);
+    width: 1920px;
+    height: 1107px;
+}
+
+.section5-box-container {
+    padding-top: 150px;
+    display: flex;
+    margin: 0 auto;
+    justify-content: space-between;
+}
+
+.section5-box {
+    width: 20%;
+    height: 400px;
+    border: 1px solid rgba(255, 255, 255, 0.7);
+    border-radius: 20px;
+    padding: 50px 30px;
+    position: relative;
+    transition: transform .5s;
+    cursor: pointer;
+}
+
+.section5-box>div {
+    position: absolute;
+    width: 292.8px;
+    height: 400px;
+    background-color: rgba(255, 255, 255, 0.6);
+    top: 0;
+    left: 0;
+    border-radius: 20px;
+    opacity: 0;
+}
+
+.section5-box:hover {
+    transform: rotateY(360deg);
+}
+
+.section5-box:hover>div{
+    opacity: 1;
+}
+
+.section5-box>h1 {
+    font-size: 1.5rem;
+    color: #fff;
+    padding-bottom: 60px;
+}
+
+.section5-box>p { 
+    font-size: 1.2rem;
+    color: white;
+    padding-bottom: 30px;
+    line-height: 2.2;
+}
+
+.section5-box>span {
+    color: white;
+}
+
+
+
+
+.footer-container {
+    width: 100%;
+    padding: 30px 180px;
+    display: flex;
+}
+
+.footer-logo {
+    background: url(../img/footerlogo.png) no-repeat center/contain;
+    width: 204px;
+    height: 116px;
+    padding-top: 280px;
+}
+
+.footer-container>ul {
+    display: flex;
+    width: 70%;
+    justify-content: space-between;
+    padding-left: 150px;
+    text-align: center;
+}
+
+.footer-container>.footer-ul-1 a {
+    color: #514E4E;
+    font-size: 1.3rem;
+    font-weight: 700;
+    line-height: 3;
+}
+
+.footer-container .footer-ul-2 a {
+    color: #7B7B7B;
+    line-height: 2.5;
+    font-size: 1rem;
+}
